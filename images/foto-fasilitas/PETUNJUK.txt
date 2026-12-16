@@ -1,0 +1,1 @@
+Simpan foto asli yang boleh digunakan di folder ini. Daftarkan pada data/photos.js (lihat petunjuk akhir file). Foto harus sesuai lokasi dan memiliki sumber serta izin penggunaan.
